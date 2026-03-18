@@ -1,0 +1,9 @@
+{
+  "name": "Client Session Log",
+  "short_name": "Sessions",
+  "display": "standalone",
+  "start_url": "/Sessions/New",
+  "background_color": "#f4f1eb",
+  "theme_color": "#f4f1eb",
+  "icons": []
+}

@@ -23,11 +23,11 @@
 
 **Purpose**: Project initialization and the simplest viable structure
 
-- [ ] T001 Create the solution and web project files in `ClientSessionLog.sln` and `src/ClientSessionLog.Web/ClientSessionLog.Web.csproj`
-- [ ] T002 Create the test project files in `tests/ClientSessionLog.Unit/ClientSessionLog.Unit.csproj`, `tests/ClientSessionLog.Integration/ClientSessionLog.Integration.csproj`, `tests/ClientSessionLog.Contract/ClientSessionLog.Contract.csproj`, and `tests/ClientSessionLog.WebClient/package.json`
-- [ ] T003 [P] Add ASP.NET Core, Microsoft.Identity.Web, and Graph integration package references in `src/ClientSessionLog.Web/ClientSessionLog.Web.csproj`
-- [ ] T004 [P] Add xUnit, WebApplicationFactory, and JavaScript test tooling dependencies in `tests/ClientSessionLog.Unit/ClientSessionLog.Unit.csproj`, `tests/ClientSessionLog.Integration/ClientSessionLog.Integration.csproj`, `tests/ClientSessionLog.Contract/ClientSessionLog.Contract.csproj`, and `tests/ClientSessionLog.WebClient/package.json`
-- [ ] T005 [P] Create the base application folders and placeholder files under `src/ClientSessionLog.Web/Pages/`, `src/ClientSessionLog.Web/Models/`, `src/ClientSessionLog.Web/Services/`, `src/ClientSessionLog.Web/Integrations/GraphWorkbook/`, `src/ClientSessionLog.Web/Configuration/`, and `src/ClientSessionLog.Web/wwwroot/`
+- [X] T001 Create the solution and web project files in `ClientSessionLog.sln` and `src/ClientSessionLog.Web/ClientSessionLog.Web.csproj`
+- [X] T002 Create the test project files in `tests/ClientSessionLog.Unit/ClientSessionLog.Unit.csproj`, `tests/ClientSessionLog.Integration/ClientSessionLog.Integration.csproj`, `tests/ClientSessionLog.Contract/ClientSessionLog.Contract.csproj`, and `tests/ClientSessionLog.WebClient/package.json`
+- [X] T003 [P] Add ASP.NET Core, Microsoft.Identity.Web, and Graph integration package references in `src/ClientSessionLog.Web/ClientSessionLog.Web.csproj`
+- [X] T004 [P] Add xUnit, WebApplicationFactory, and JavaScript test tooling dependencies in `tests/ClientSessionLog.Unit/ClientSessionLog.Unit.csproj`, `tests/ClientSessionLog.Integration/ClientSessionLog.Integration.csproj`, `tests/ClientSessionLog.Contract/ClientSessionLog.Contract.csproj`, and `tests/ClientSessionLog.WebClient/package.json`
+- [X] T005 [P] Create the base application folders and placeholder files under `src/ClientSessionLog.Web/Pages/`, `src/ClientSessionLog.Web/Models/`, `src/ClientSessionLog.Web/Services/`, `src/ClientSessionLog.Web/Integrations/GraphWorkbook/`, `src/ClientSessionLog.Web/Configuration/`, and `src/ClientSessionLog.Web/wwwroot/`
 
 ---
 
@@ -37,15 +37,15 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T006 Configure application startup, Razor Pages, authentication, and DI wiring in `src/ClientSessionLog.Web/Program.cs`
-- [ ] T007 [P] Add environment, workbook, and authentication settings scaffolding in `src/ClientSessionLog.Web/appsettings.json`, `src/ClientSessionLog.Web/appsettings.Development.json`, `src/ClientSessionLog.Web/Configuration/WorkbookOptions.cs`, and `src/ClientSessionLog.Web/Configuration/AuthOptions.cs`
-- [ ] T008 [P] Implement shared Microsoft Graph workbook client abstractions in `src/ClientSessionLog.Web/Integrations/GraphWorkbook/IGraphWorkbookClient.cs`, `src/ClientSessionLog.Web/Integrations/GraphWorkbook/GraphWorkbookClient.cs`, and `src/ClientSessionLog.Web/Integrations/GraphWorkbook/GraphWorkbookModels.cs`
-- [ ] T009 [P] Implement shared domain models in `src/ClientSessionLog.Web/Models/ClientMasterEntry.cs`, `src/ClientSessionLog.Web/Models/SessionDraft.cs`, `src/ClientSessionLog.Web/Models/OfflineSessionQueueItem.cs`, `src/ClientSessionLog.Web/Models/SessionRecord.cs`, `src/ClientSessionLog.Web/Models/CurrentMonthSummary.cs`, and `src/ClientSessionLog.Web/Models/LocationSessionSummary.cs`
-- [ ] T010 Implement shared error handling and structured request logging in `src/ClientSessionLog.Web/Pages/Error.cshtml`, `src/ClientSessionLog.Web/Pages/Error.cshtml.cs`, and `src/ClientSessionLog.Web/Services/Diagnostics/RequestLoggingService.cs`
-- [ ] T011 [P] Implement the PWA shell scaffold in `src/ClientSessionLog.Web/wwwroot/manifest.webmanifest`, `src/ClientSessionLog.Web/wwwroot/service-worker.js`, and `src/ClientSessionLog.Web/wwwroot/js/connectivity/pwa-bootstrap.js`
-- [ ] T012 [P] Implement IndexedDB cache and queue infrastructure in `src/ClientSessionLog.Web/wwwroot/js/offline-queue/db.js`, `src/ClientSessionLog.Web/wwwroot/js/offline-queue/client-cache.js`, and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/session-queue.js`
-- [ ] T013 [P] Implement shared sync API contracts in `src/ClientSessionLog.Web/Models/Sync/BootstrapResponse.cs`, `src/ClientSessionLog.Web/Models/Sync/SyncSessionRequest.cs`, and `src/ClientSessionLog.Web/Models/Sync/SyncSessionResult.cs`
-- [ ] T014 Implement workbook schema validation for `ClientMaster`, `ClientHours`, and `SyncId` in `src/ClientSessionLog.Web/Services/WorkbookSchemaValidator.cs`
+- [X] T006 Configure application startup, Razor Pages, authentication, and DI wiring in `src/ClientSessionLog.Web/Program.cs`
+- [X] T007 [P] Add environment, workbook, and authentication settings scaffolding in `src/ClientSessionLog.Web/appsettings.json`, `src/ClientSessionLog.Web/appsettings.Development.json`, `src/ClientSessionLog.Web/Configuration/WorkbookOptions.cs`, and `src/ClientSessionLog.Web/Configuration/AuthOptions.cs`
+- [X] T008 [P] Implement shared Microsoft Graph workbook client abstractions in `src/ClientSessionLog.Web/Integrations/GraphWorkbook/IGraphWorkbookClient.cs`, `src/ClientSessionLog.Web/Integrations/GraphWorkbook/GraphWorkbookClient.cs`, and `src/ClientSessionLog.Web/Integrations/GraphWorkbook/GraphWorkbookModels.cs`
+- [X] T009 [P] Implement shared domain models in `src/ClientSessionLog.Web/Models/ClientMasterEntry.cs`, `src/ClientSessionLog.Web/Models/SessionDraft.cs`, `src/ClientSessionLog.Web/Models/OfflineSessionQueueItem.cs`, `src/ClientSessionLog.Web/Models/SessionRecord.cs`, `src/ClientSessionLog.Web/Models/CurrentMonthSummary.cs`, and `src/ClientSessionLog.Web/Models/LocationSessionSummary.cs`
+- [X] T010 Implement shared error handling and structured request logging in `src/ClientSessionLog.Web/Pages/Error.cshtml`, `src/ClientSessionLog.Web/Pages/Error.cshtml.cs`, and `src/ClientSessionLog.Web/Services/Diagnostics/RequestLoggingService.cs`
+- [X] T011 [P] Implement the PWA shell scaffold in `src/ClientSessionLog.Web/wwwroot/manifest.webmanifest`, `src/ClientSessionLog.Web/wwwroot/service-worker.js`, and `src/ClientSessionLog.Web/wwwroot/js/connectivity/pwa-bootstrap.js`
+- [X] T012 [P] Implement IndexedDB cache and queue infrastructure in `src/ClientSessionLog.Web/wwwroot/js/offline-queue/db.js`, `src/ClientSessionLog.Web/wwwroot/js/offline-queue/client-cache.js`, and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/session-queue.js`
+- [X] T013 [P] Implement shared sync API contracts in `src/ClientSessionLog.Web/Models/Sync/BootstrapResponse.cs`, `src/ClientSessionLog.Web/Models/Sync/SyncSessionRequest.cs`, and `src/ClientSessionLog.Web/Models/Sync/SyncSessionResult.cs`
+- [X] T014 Implement workbook schema validation for `ClientMaster`, `ClientHours`, and `SyncId` in `src/ClientSessionLog.Web/Services/WorkbookSchemaValidator.cs`
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -61,19 +61,19 @@
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T015 [P] [US1] Add unit tests for session defaulting and validation in `tests/ClientSessionLog.Unit/Sessions/SessionDraftServiceTests.cs`
-- [ ] T016 [P] [US1] Add contract tests for bootstrap and initial session sync payloads in `tests/ClientSessionLog.Contract/Sessions/BootstrapAndSyncContractTests.cs`
-- [ ] T017 [P] [US1] Add integration tests for the session entry page and online save flow in `tests/ClientSessionLog.Integration/Sessions/SessionEntryFlowTests.cs`
-- [ ] T018 [P] [US1] Add web client tests for offline queue save and pending status feedback in `tests/ClientSessionLog.WebClient/sessions/session-entry.offline.test.js`
+- [X] T015 [P] [US1] Add unit tests for session defaulting and validation in `tests/ClientSessionLog.Unit/Sessions/SessionDraftServiceTests.cs`
+- [X] T016 [P] [US1] Add contract tests for bootstrap and initial session sync payloads in `tests/ClientSessionLog.Contract/Sessions/BootstrapAndSyncContractTests.cs`
+- [X] T017 [P] [US1] Add integration tests for the session entry page and online save flow in `tests/ClientSessionLog.Integration/Sessions/SessionEntryFlowTests.cs`
+- [X] T018 [P] [US1] Add web client tests for offline queue save and pending status feedback in `tests/ClientSessionLog.WebClient/sessions/session-entry.offline.test.js`
 
 ### Implementation for User Story 1
 
-- [ ] T019 [P] [US1] Implement client-default and session-draft services in `src/ClientSessionLog.Web/Services/Sessions/ClientDefaultsService.cs` and `src/ClientSessionLog.Web/Services/Sessions/SessionDraftService.cs`
-- [ ] T020 [P] [US1] Implement the session entry page model and markup in `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml` and `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml.cs`
-- [ ] T021 [P] [US1] Implement bootstrap and immediate session sync route mappings in `src/ClientSessionLog.Web/Configuration/BootstrapRouteExtensions.cs` and `src/ClientSessionLog.Web/Configuration/SessionSyncRouteExtensions.cs`
-- [ ] T022 [P] [US1] Implement client cache hydration and entry-form browser logic in `src/ClientSessionLog.Web/wwwroot/js/offline-queue/client-cache.js` and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/session-entry.js`
-- [ ] T023 [US1] Wire the entry form to online immediate sync and offline local queue save in `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml`, `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml.cs`, and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/session-entry.js`
-- [ ] T024 [US1] Add success, validation, and pending-sync feedback in `src/ClientSessionLog.Web/Services/Sessions/SessionCommandService.cs` and `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml`
+- [X] T019 [P] [US1] Implement client-default and session-draft services in `src/ClientSessionLog.Web/Services/Sessions/ClientDefaultsService.cs` and `src/ClientSessionLog.Web/Services/Sessions/SessionDraftService.cs`
+- [X] T020 [P] [US1] Implement the session entry page model and markup in `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml` and `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml.cs`
+- [X] T021 [P] [US1] Implement bootstrap and immediate session sync route mappings in `src/ClientSessionLog.Web/Configuration/BootstrapRouteExtensions.cs` and `src/ClientSessionLog.Web/Configuration/SessionSyncRouteExtensions.cs`
+- [X] T022 [P] [US1] Implement client cache hydration and entry-form browser logic in `src/ClientSessionLog.Web/wwwroot/js/offline-queue/client-cache.js` and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/session-entry.js`
+- [X] T023 [US1] Wire the entry form to online immediate sync and offline local queue save in `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml`, `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml.cs`, and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/session-entry.js`
+- [X] T024 [US1] Add success, validation, and pending-sync feedback in `src/ClientSessionLog.Web/Services/Sessions/SessionCommandService.cs` and `src/ClientSessionLog.Web/Pages/Sessions/New.cshtml`
 
 **Checkpoint**: User Story 1 should be fully functional and testable independently
 
@@ -87,15 +87,15 @@
 
 ### Tests for User Story 2 ⚠️
 
-- [ ] T025 [P] [US2] Add unit tests for merged history ordering and status mapping in `tests/ClientSessionLog.Unit/History/SessionHistoryServiceTests.cs`
-- [ ] T026 [P] [US2] Add integration tests for the history page with synchronized and pending items in `tests/ClientSessionLog.Integration/History/HistoryPageTests.cs`
-- [ ] T027 [P] [US2] Add web client tests for pending and failed status rendering in `tests/ClientSessionLog.WebClient/history/history-status.test.js`
+- [X] T025 [P] [US2] Add unit tests for merged history ordering and status mapping in `tests/ClientSessionLog.Unit/History/SessionHistoryServiceTests.cs`
+- [X] T026 [P] [US2] Add integration tests for the history page with synchronized and pending items in `tests/ClientSessionLog.Integration/History/HistoryPageTests.cs`
+- [X] T027 [P] [US2] Add web client tests for pending and failed status rendering in `tests/ClientSessionLog.WebClient/history/history-status.test.js`
 
 ### Implementation for User Story 2
 
-- [ ] T028 [P] [US2] Implement history query models and service in `src/ClientSessionLog.Web/Models/History/SessionHistoryItem.cs` and `src/ClientSessionLog.Web/Services/History/SessionHistoryService.cs`
-- [ ] T029 [US2] Implement the history page model and markup in `src/ClientSessionLog.Web/Pages/History/Index.cshtml` and `src/ClientSessionLog.Web/Pages/History/Index.cshtml.cs`
-- [ ] T030 [US2] Add pending/failed sync status presentation and empty-state behavior in `src/ClientSessionLog.Web/Pages/History/Index.cshtml` and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/history-status.js`
+- [X] T028 [P] [US2] Implement history query models and service in `src/ClientSessionLog.Web/Models/History/SessionHistoryItem.cs` and `src/ClientSessionLog.Web/Services/History/SessionHistoryService.cs`
+- [X] T029 [US2] Implement the history page model and markup in `src/ClientSessionLog.Web/Pages/History/Index.cshtml` and `src/ClientSessionLog.Web/Pages/History/Index.cshtml.cs`
+- [X] T030 [US2] Add pending/failed sync status presentation and empty-state behavior in `src/ClientSessionLog.Web/Pages/History/Index.cshtml` and `src/ClientSessionLog.Web/wwwroot/js/offline-queue/history-status.js`
 
 **Checkpoint**: User Story 2 should be fully functional and testable independently
 

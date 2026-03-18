@@ -1,0 +1,30 @@
+@page
+@model ClientSessionLog.Web.Pages.History.IndexModel
+
+<div class="card">
+    <h2>Session History</h2>
+    <p>Pending and failed local sessions load on this device after the page opens.</p>
+
+    <div class="status" data-history-empty-state hidden="@(Model.Items.Count > 0 ? "hidden" : null)">No session history is available yet.</div>
+
+    <ul data-history-list>
+        @foreach (var item in Model.Items)
+        {
+            <li data-history-item>
+                <strong>@item.ClientCode</strong>
+                <span>@item.SessionDate.ToString("yyyy-MM-dd")</span>
+                <span>@item.Location</span>
+                <span>@(item.Fee?.ToString("0.00") ?? "-")</span>
+                <span>@item.StatusLabel</span>
+                @if (!string.IsNullOrWhiteSpace(item.StatusDetail))
+                {
+                    <span>@item.StatusDetail</span>
+                }
+            </li>
+        }
+    </ul>
+</div>
+
+@section Scripts {
+    <script type="module" src="/js/offline-queue/history-status.js"></script>
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Client Session Log</title>
+    <style>
+        :root { color-scheme: light; }
+        body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f1eb; color: #1b1b1b; }
+        header, main { max-width: 720px; margin: 0 auto; padding: 1rem; }
+        nav { display: flex; gap: 1rem; font-size: 0.95rem; }
+        a { color: #0b57d0; text-decoration: none; }
+        .card { background: #fff; border: 1px solid #d8d1c7; border-radius: 12px; padding: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+        .field { display: grid; gap: 0.35rem; margin-bottom: 0.8rem; }
+        input, select, button { font: inherit; padding: 0.7rem; border-radius: 8px; border: 1px solid #b7afa5; }
+        button { background: #1f6f50; color: #fff; border: 0; }
+        .status { margin-bottom: 1rem; padding: 0.75rem; border-radius: 8px; background: #eef7f1; }
+        .errors { color: #8b1e1e; }
+        ul { padding-left: 1.25rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Client Session Log</h1>
+        <nav>
+            <a href="/Sessions/New">New Session</a>
+            <a href="/History">History</a>
+            <a href="/Summary">Summary</a>
+        </nav>
+    </header>
+    <main>
+        @RenderBody()
+    </main>
+    <script type="module" src="/js/connectivity/pwa-bootstrap.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

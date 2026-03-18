@@ -1,0 +1,48 @@
+@page
+@model ClientSessionLog.Web.Pages.Sessions.NewModel
+
+<div class="card">
+    <div id="sync-status" class="status">Loading client defaults...</div>
+
+    <form id="session-form">
+        <div class="field">
+            <label for="clientCode">Client</label>
+            <select id="clientCode" name="clientCode" required>
+                <option value="">Select a client</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="sessionDate">Date</label>
+            <input id="sessionDate" name="sessionDate" type="date" value="@Model.DefaultSessionDate" required />
+        </div>
+
+        <div class="field">
+            <label for="hours">Hours</label>
+            <input id="hours" name="hours" type="number" min="0.1" step="0.1" value="1" required />
+        </div>
+
+        <div class="field">
+            <label for="visitType">Visit Type</label>
+            <input id="visitType" name="visitType" value="p" required />
+        </div>
+
+        <div class="field">
+            <label for="fee">Fee</label>
+            <input id="fee" name="fee" type="number" min="0" step="0.01" required />
+        </div>
+
+        <div class="field">
+            <label for="location">Location</label>
+            <input id="location" name="location" required />
+        </div>
+
+        <button type="submit">Save Session</button>
+    </form>
+
+    <div id="form-errors" class="errors"></div>
+</div>
+
+@section Scripts {
+    <script type="module" src="/js/offline-queue/session-entry.js"></script>
+}
